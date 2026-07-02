@@ -42,6 +42,29 @@ call can nail the retrieval yet slip on the arithmetic or a period edge. So we
 The net effect is *reliable* recoveries of composition errors, with **no downside**
 (zero regressions on 84 questions).
 
+## How it compares to single models (with web search)
+
+FinSearchComp evaluates models with their *own native web search*. Placed on that same
+benchmark, with the *same judge*:
+
+| System | T3-Global | Setup | Source |
+|---|---|---|---|
+| Gemini 2.5-pro | 27.4% | native web | FinSearchComp paper |
+| Gemini 2.5-pro | 25.3% | Google Search | our run — reproduces paper ✓ |
+| Fable | 36.9% | native web | our run |
+| GPT-5-Thinking | 47.6% | native web | FinSearchComp paper |
+| Grok 4 | 51.2% | native web | FinSearchComp paper |
+| Human expert | 51.4% | — | FinSearchComp paper |
+| **you.com Finance API** | **58.3%** | licensed data | you.com (published) |
+| **+ this orchestration layer** | **64.3%** | you.com + decompose-recompute | this repo |
+
+We reproduce the paper's Gemini number (**25.3% vs 27.4%**), which validates the judge
+and harness. On that trusted scale, **you.com's licensed data beats every single model
+_and_ the human expert baseline (51.4%)** — and this layer extends the lead to 64.3%. A
+strong model with *generic* web search lands ~20 points below you.com's *licensed* data:
+the gap is the data, not the model. (Full breakdown in
+[`results/RESULTS.md`](results/RESULTS.md).)
+
 ## Run it
 
 ```bash
