@@ -1,0 +1,506 @@
+{
+  "(T3)Complex_Historical_Investigation_021": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Alphabet GOOG (Class C) ",
+    "latency_s": 258.1
+  },
+  "(T3)Complex_Historical_Investigation_231": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Open/close prices in led",
+    "latency_s": 164.2
+  },
+  "(T3)Complex_Historical_Investigation_235": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger [2] explicitly st",
+    "latency_s": 549.2
+  },
+  "(T3)Complex_Historical_Investigation_b037": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:HKD/CNY central parity r",
+    "latency_s": 135.3
+  },
+  "(T3)Complex_Historical_Investigation_229": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 100.8
+  },
+  "(T3)Complex_Historical_Investigation_005": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Taiwan per-capita GDP da",
+    "latency_s": 235.5
+  },
+  "(T3)Complex_Historical_Investigation_223": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:The 17.9% max (Q4 2020) ",
+    "latency_s": 366.5
+  },
+  "(T3)Complex_Historical_Investigation_225": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger only gives a URL ",
+    "latency_s": 214.6
+  },
+  "(T3)Complex_Historical_Investigation_222": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 1,
+    "mode": "panel:B(2/2)",
+    "latency_s": 483.6
+  },
+  "(T3)Complex_Historical_Investigation_214": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 104.7
+  },
+  "(T3)Complex_Historical_Investigation_227": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 130.1
+  },
+  "(T3)Complex_Historical_Investigation_b013": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 123.4
+  },
+  "(T3)Complex_Historical_Investigation_018": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 172.1
+  },
+  "(T3)Complex_Historical_Investigation_111": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 152.0
+  },
+  "(T3)Complex_Historical_Investigation_b014": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 76.7
+  },
+  "(T3)Complex_Historical_Investigation_216": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 205.4
+  },
+  "(T3)Complex_Historical_Investigation_006": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "agree->safe",
+    "latency_s": 179.4
+  },
+  "(T3)Complex_Historical_Investigation_063": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:May 30 value is approxim",
+    "latency_s": 175.5
+  },
+  "(T3)Complex_Historical_Investigation_202": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Ledger contains only 10-",
+    "latency_s": 141.1
+  },
+  "(T3)Complex_Historical_Investigation_220": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Trading volume on Jan 24",
+    "latency_s": 126.7
+  },
+  "(T3)Complex_Historical_Investigation_205": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 188.8
+  },
+  "(T3)Complex_Historical_Investigation_015": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:China male/female counts",
+    "latency_s": 222.6
+  },
+  "(T3)Complex_Historical_Investigation_017": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:A(1/2)",
+    "latency_s": 220.3
+  },
+  "(T3)Complex_Historical_Investigation_228": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 153.0
+  },
+  "(T3)Complex_Historical_Investigation_b004": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 171.7
+  },
+  "(T3)Complex_Historical_Investigation_b028": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:S&P 500 and CSI 300 cons",
+    "latency_s": 235.9
+  },
+  "(T3)Complex_Historical_Investigation_023": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 239.9
+  },
+  "(T3)Complex_Historical_Investigation_201": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks the specifi",
+    "latency_s": 138.3
+  },
+  "(T3)Complex_Historical_Investigation_b006": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 179.9
+  },
+  "(T3)Complex_Historical_Investigation_b026": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Nasdaq Composite and S&P",
+    "latency_s": 190.9
+  },
+  "(T3)Complex_Historical_Investigation_226": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:undecomposable",
+    "latency_s": 171.2
+  },
+  "(T3)Complex_Historical_Investigation_238": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:undecomposable",
+    "latency_s": 95.3
+  },
+  "(T3)Complex_Historical_Investigation_001": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Closing price on event d",
+    "latency_s": 103.2
+  },
+  "(T3)Complex_Historical_Investigation_024": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger only cites the da",
+    "latency_s": 579.8
+  },
+  "(T3)Complex_Historical_Investigation_234": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Ledger lacks a verified ",
+    "latency_s": 291.2
+  },
+  "(T3)Complex_Historical_Investigation_b009": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 166.7
+  },
+  "(T3)Complex_Historical_Investigation_b030": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 116.9
+  },
+  "(T3)Complex_Historical_Investigation_b029": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:STAR 50 & SSE 50 volumes",
+    "latency_s": 385.5
+  },
+  "(T3)Complex_Historical_Investigation_230": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Interim revenue figures ",
+    "latency_s": 250.8
+  },
+  "(T3)Complex_Historical_Investigation_207": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 110.9
+  },
+  "(T3)Complex_Historical_Investigation_b017": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 76.7
+  },
+  "(T3)Complex_Historical_Investigation_b010": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "panel:A(1/2)",
+    "latency_s": 215.1
+  },
+  "(T3)Complex_Historical_Investigation_211": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "agree->safe",
+    "latency_s": 118.2
+  },
+  "(T3)Complex_Historical_Investigation_b020": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 62.2
+  },
+  "(T3)Complex_Historical_Investigation_209": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:A(1/2)",
+    "latency_s": 139.2
+  },
+  "(T3)Complex_Historical_Investigation_011": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "agree->safe",
+    "latency_s": 126.4
+  },
+  "(T3)Complex_Historical_Investigation_037": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 116.2
+  },
+  "(T3)Complex_Historical_Investigation_237": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks any constit",
+    "latency_s": 255.1
+  },
+  "(T3)Complex_Historical_Investigation_236": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks a complete ",
+    "latency_s": 1571.5
+  },
+  "(T3)Complex_Historical_Investigation_b040": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "panel:A(1/2)",
+    "latency_s": 126.6
+  },
+  "(T3)Complex_Historical_Investigation_b015": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks complete qu",
+    "latency_s": 216.1
+  },
+  "(T3)Complex_Historical_Investigation_047": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 140.5
+  },
+  "(T3)Complex_Historical_Investigation_213": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 132.6
+  },
+  "(T3)Complex_Historical_Investigation_217": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:undecomposable",
+    "latency_s": 117.8
+  },
+  "(T3)Complex_Historical_Investigation_110": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 196.0
+  },
+  "(T3)Complex_Historical_Investigation_010": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks the stock l",
+    "latency_s": 190.3
+  },
+  "(T3)Complex_Historical_Investigation_050": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Ledger only provides API",
+    "latency_s": 154.5
+  },
+  "(T3)Complex_Historical_Investigation_b038": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:EUR/CNY central parity r",
+    "latency_s": 121.9
+  },
+  "(T3)Complex_Historical_Investigation_210": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger only provides Jan",
+    "latency_s": 1193.7
+  },
+  "(T3)Complex_Historical_Investigation_203": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "safe(guard)",
+    "latency_s": 153.7
+  },
+  "(T3)Complex_Historical_Investigation_219": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks the share-c",
+    "latency_s": 220.6
+  },
+  "(T3)Complex_Historical_Investigation_b005": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 157.6
+  },
+  "(T3)Complex_Historical_Investigation_b012": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 96.7
+  },
+  "(T3)Complex_Historical_Investigation_218": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "panel:A(1/2)",
+    "latency_s": 333.8
+  },
+  "(T3)Complex_Historical_Investigation_b016": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Step 1 says TSLA but ste",
+    "latency_s": 163.5
+  },
+  "(T3)Complex_Historical_Investigation_221": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 128.0
+  },
+  "(T3)Complex_Historical_Investigation_240": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 178.0
+  },
+  "(T3)Complex_Historical_Investigation_212": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:Intraday high and low of",
+    "latency_s": 68.5
+  },
+  "(T3)Complex_Historical_Investigation_b007": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 1,
+    "mode": "panel:B(2/2)",
+    "latency_s": 184.7
+  },
+  "(T3)Complex_Historical_Investigation_239": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 351.3
+  },
+  "(T3)Complex_Historical_Investigation_b011": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:A(1/2)",
+    "latency_s": 250.5
+  },
+  "(T3)Complex_Historical_Investigation_b036": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 150.9
+  },
+  "(T3)Complex_Historical_Investigation_199": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 92.1
+  },
+  "(T3)Complex_Historical_Investigation_208": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:undecomposable",
+    "latency_s": 206.5
+  },
+  "(T3)Complex_Historical_Investigation_200": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Ledger lacks EIA annual ",
+    "latency_s": 120.7
+  },
+  "(T3)Complex_Historical_Investigation_b019": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:undecomposable",
+    "latency_s": 111.0
+  },
+  "(T3)Complex_Historical_Investigation_b008": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:A(0/2)",
+    "latency_s": 477.1
+  },
+  "(T3)Complex_Historical_Investigation_b018": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "abstain:TSM weekly turnover rate",
+    "latency_s": 174.3
+  },
+  "(T3)Complex_Historical_Investigation_233": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 134.7
+  },
+  "(T3)Complex_Historical_Investigation_215": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:B(2/2)",
+    "latency_s": 223.2
+  },
+  "(T3)Complex_Historical_Investigation_046": {
+    "youcom_correct": 1,
+    "orchestrated_correct": 1,
+    "mode": "agree->safe",
+    "latency_s": 63.9
+  },
+  "(T3)Complex_Historical_Investigation_b039": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 1,
+    "mode": "panel:B(2/2)",
+    "latency_s": 166.7
+  },
+  "(T3)Complex_Historical_Investigation_060": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "abstain:Peak date is inconsisten",
+    "latency_s": 139.2
+  },
+  "(T3)Complex_Historical_Investigation_224": {
+    "youcom_correct": 0,
+    "orchestrated_correct": 0,
+    "mode": "panel:B(2/2)",
+    "latency_s": 169.3
+  }
+}
