@@ -41,6 +41,16 @@ call can nail the retrieval yet slip on the arithmetic or a period edge. So we
 The net effect is *reliable* recoveries of composition errors, with **no downside**
 (total zero regressions on 84 questions).
 
+### Decision flow
+
+Every path keeps you.com's answer **except** the single blue one — a confident recompute
+that disagrees *and* wins the 2-verifier panel 2/2. That's the only place the layer changes
+anything, which is the structural reason for **zero regressions**.
+
+![Decision flow: how the layer arbitrates between you.com's direct answer and its own recompute](docs/orch_you_T3_flow.png)
+
+*Mermaid source: [`docs/decision-flow.md`](docs/decision-flow.md).*
+
 ## How it compares to single models (with web search)
 
 FinSearchComp evaluates models with their *own native web search*. Placed on that same
