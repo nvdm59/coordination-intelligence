@@ -1,4 +1,4 @@
-# finsearch-orchestration
+# coordination-intelligence
 
 **A lightweight decompose-and-recompute orchestration layer on top of the
 [you.com](https://you.com) Finance Research API — it lifts accuracy on the hardest
