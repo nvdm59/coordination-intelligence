@@ -1,8 +1,5 @@
 # Coordination Intelligence for Multi-Agent Systems
 
-Research and open-source implementations of learnable coordination layers for multi-agent AI systems
-
----
 
 **A lightweight decompose-and-recompute orchestration layer on top of the
 [you.com](https://you.com) Finance Research API: it lifts accuracy on the hardest
