@@ -1,7 +1,11 @@
-# coordination-intelligence
+# Coordination Intelligence for Multi-Agent Systems
+
+Research and open-source implementations of learnable coordination layers for multi-agent AI systems
+
+---
 
 **A lightweight decompose-and-recompute orchestration layer on top of the
-[you.com](https://you.com) Finance Research API — it lifts accuracy on the hardest
+[you.com](https://you.com) Finance Research API: it lifts accuracy on the hardest
 tier of [FinSearchComp](https://arxiv.org/abs/2509.13160) (T3, "Complex Historical
 Investigation") using only the same `deep` calls, with zero regressions.**
 
@@ -13,9 +17,8 @@ Investigation") using only the same `deep` calls, with zero regressions.**
 | **+ decompose-and-recompute orchestration** | **64.3%** | **54 / 84** |
 |  | **+6 points** | **+5 questions · 0 regressions** |
 
-Same `deep` tier for both, no additional data source. The API is already #1 on T3 —
-a genuine data moat — and well ahead of general web agents. The orchestration layer
-doesn't replace it; it **extracts more from it** on the multi-hop questions, with
+Same `deep` tier for both, no additional data source. The you.com API is already #1 on T3 —
+a genuine data moat — and well ahead of general web agents. The orchestration layer **extracts more from it** on the multi-hop questions, with
 **zero regressions** across all 84.
 
 > **On the baseline:** 58.3% is you.com's *published* T3 `deep` figure. you.com is
@@ -25,22 +28,21 @@ doesn't replace it; it **extracts more from it** on the multi-hop questions, wit
 
 ## Why it works
 
-The hardest T3 misses aren't data-access failures — they're **composition** failures:
-retrieve four values across different fiscal periods, then combine them, and a single
+The hardest T3 misses aren't data-access failures, they're **composition** failures: for example, retrieve four values across different fiscal periods, then combine them, and a single
 call can nail the retrieval yet slip on the arithmetic or a period edge. So we
-**separate retrieval from computation**:
+**separate retrieval from computation**, here is the breakdown:
 
 1. **Decompose** the question into atomic lookups — an ensemble of *K* independent
    plans, unioned for coverage and stability.
 2. **Retrieve** each lookup precisely via you.com `deep`.
 3. **Recompute** the answer explicitly from the itemized evidence.
 4. **Arbitrate**: if the recompute agrees with a direct you.com answer, ship the
-   direct answer; if they disagree, a small verifier panel decides — defaulting to
+   direct answer; if they disagree, small verifier panel decides: defaulting to
    the direct answer unless the recompute is clearly better. Open-universe screening
-   questions ("top-N among *all* S&P 500…") are detected and left to the API.
+   questions ("top-N among *all* S&P 500…") are detected and deliberately left to the API.
 
 The net effect is *reliable* recoveries of composition errors, with **no downside**
-(zero regressions on 84 questions).
+(total zero regressions on 84 questions).
 
 ## How it compares to single models (with web search)
 
@@ -65,7 +67,7 @@ strong model with *generic* web search lands ~20 points below you.com's *license
 the gap is the data, not the model. (Full breakdown in
 [`results/RESULTS.md`](results/RESULTS.md).)
 
-## Run it
+## Running the benchmark
 
 ```bash
 pip install -r requirements.txt
@@ -77,12 +79,12 @@ python run_benchmark.py --limit 10 # quick sample
 Our per-question results are in [`results/t3_results.json`](results/t3_results.json)
 and the write-up in [`results/RESULTS.md`](results/RESULTS.md).
 
-## Honest notes
+## Notes
 
 - **you.com is non-deterministic** (~a few questions run-to-run), so the layer is
   compared *paired* against a you.com run from the same session.
-- **The layer costs latency**, not less — it fires several `deep` hops per question,
-  so it is slower than a single call (~2× median). The trade is accuracy for latency.
+- **The layer costs latency**, but additions are slight: it fires several `deep` hops per question,
+  median latency per question: 167s, for a single call 139s. 
 - **Ceiling**: open-universe *screening/ranking* questions ("top-N / count among all
   S&P 500 / NASDAQ") are wrong for both the API and the layer and are unrecoverable by
   decomposition — they need a screener/database, not orchestration. That caps the lift.
