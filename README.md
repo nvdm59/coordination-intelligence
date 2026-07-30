@@ -23,6 +23,14 @@ a genuine data moat — and well ahead of general web agents. The orchestration 
 > direct `deep` call scored 60.7% (51/84), so the layer beats even that fresh run by
 > **+3.6pp** with 0 regressions. Both comparisons are fully live, same tier.
 
+## ➕ New: run the layer yourself (multi-hop / FRAMES)
+
+The successor to this orchestration now runs as an installable runtime. See
+[`relate-layer/`](relate-layer/) for lay-person instructions to **(1)** install the
+wheel, **(2)** reproduce the published FRAMES numbers (you.com research `lite`
+71.6% → **81.3%** with the layer, measured with the same judge you.com's own
+eval harness uses), and **(3)** run it on your own questions from a CSV.
+
 ## Why it works
 
 The hardest T3 misses aren't data-access failures, they're **composition** failures: for example, retrieve four values across different fiscal periods, then combine them, and a single

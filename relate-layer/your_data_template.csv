@@ -1,0 +1,3 @@
+question,answer,baseline
+"Which company acquired the startup founded by the creator of Python's requests library, and in what year?","<gold answer if you have one — else leave empty>","<your current system's answer — else leave empty and the you.com lite answer is used>"
+"What was the revenue of the company that acquired GitHub in the fiscal year of the acquisition?",,
